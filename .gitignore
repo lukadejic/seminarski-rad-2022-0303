@@ -1,0 +1,23 @@
+# zavisnosti
+/node_modules
+
+# next.js
+/.next/
+/out/
+/build
+
+# okruzenje
+.env
+.env.local
+.env*.local
+
+# ostalo
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
