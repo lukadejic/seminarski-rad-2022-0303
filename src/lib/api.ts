@@ -45,3 +45,7 @@ function pgCode(err: unknown): string | undefined {
   const e = err as { code?: string; cause?: { code?: string } };
   return e?.code ?? e?.cause?.code;
 }
+
+export type RouteCtx<P extends Record<string, string> = { id: string }> = {
+  params: Promise<P>;
+};
