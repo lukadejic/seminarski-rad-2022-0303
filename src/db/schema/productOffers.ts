@@ -10,7 +10,7 @@ export const productOffers = pgTable("product_offers", {
   categoryId: uuid("category_id")
     .notNull()
     .references(() => productCategories.id, { onDelete: "restrict" }),
-  code: varchar("code", { length: 50 }),
+  code: varchar("code", { length: 50 }).notNull(),
   name: varchar("name", { length: 200 }).notNull(),
   description: text("description"),
   imageUrl: text("image_url").notNull(),

@@ -15,6 +15,13 @@
       "when": 1797277061388,
       "tag": "0001_add_user_address",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797277123407,
+      "tag": "0002_offer_code_required",
+      "breakpoints": true
     }
   ]
 }

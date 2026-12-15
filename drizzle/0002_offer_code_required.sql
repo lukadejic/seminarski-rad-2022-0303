@@ -1,0 +1,1 @@
+ALTER TABLE "product_offers" ALTER COLUMN "code" SET NOT NULL;
