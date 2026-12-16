@@ -1,5 +1,28 @@
 @import "tailwindcss";
 
+@theme {
+  --color-brand-50: #effaf8;
+  --color-brand-100: #d4f1ec;
+  --color-brand-200: #a9e2d9;
+  --color-brand-500: #1f9e8c;
+  --color-brand-600: #157f71;
+  --color-brand-700: #13665c;
+  --color-brand-800: #13524b;
+  --color-brand-900: #0d2f2b;
+
+  --color-cargo-400: #f6b44b;
+  --color-cargo-500: #ee9a1c;
+  --color-cargo-600: #d27b0d;
+
+  --font-sans: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+}
+
 body {
-  font-family: system-ui, sans-serif;
+  @apply bg-stone-100 text-slate-800 antialiased;
+}
+
+/* fini scrollbar za tabele */
+.table-scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
 }
