@@ -26,3 +26,7 @@ body {
   overflow-x: auto;
   scrollbar-width: thin;
 }
+
+nextjs-portal {
+  display: none !important;
+}
